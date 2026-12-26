@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zidan Aqila Muhammad, Android developer</title>
+<meta name="description" content="Android developer working in Kotlin and Java on point-of-sale, field inspection and sales apps. Five apps live on Google Play.">
+<meta property="og:title" content="Zidan Aqila Muhammad, Android developer">
+<meta property="og:description" content="Point-of-sale, field inspection and sales apps in Kotlin and Java. Five live on Google Play.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#2c1a2a">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path fill='%232c1764' d='M0 0h32v32H0z'/><path fill='%23fff' d='M8 5h16v22l-4-3-4 3-4-3-4 3z'/><path stroke='%232c1764' stroke-width='2' d='M11 11h10M11 16h10'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&family=IBM+Plex+Mono:wght@400;600&display=swap">
+<style>
+/* Carbon-copy nota paper at night: the pink and yellow sheets become dark tints and soft accents. */
+:root{color-scheme:dark;--bg:#17131e;--ink:#e6dfec;--pink:#2c1a2a;--yellow:#262015;--rose:#eea6c0;--gold:#e3cb80;--dark:#241830}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-stretch:118%;font-weight:800;line-height:1.05;margin:0;text-wrap:balance}
+h1,h2{color:var(--rose)}
+h1{font-size:clamp(36px,5vw,60px)}
+h2{font-size:clamp(30px,4vw,46px)}
+h3{font-size:clamp(23px,2.4vw,30px)}
+p,ul,dl{margin:0}
+a{color:inherit;text-underline-offset:4px}
+a:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
+img{display:block;width:100%;height:auto}
+.band{padding:clamp(48px,7vw,96px) max(5vw,20px)}
+.in{max-width:1180px;margin:auto}
+.btn{display:inline-block;padding:12px 20px;background:var(--rose);color:var(--dark);font-weight:700;text-decoration:none}
+.btn:hover{background:#f7c3d5}
+.tech{font-size:15px}
+
+.hero{background:var(--pink);padding-top:0;overflow:clip}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(32px,6vw,88px)}
+.intro{padding-top:clamp(56px,11vw,150px);display:grid;gap:24px;align-content:start;justify-items:start}
+.intro p{font-size:clamp(18px,1.7vw,21px);max-width:34em}
+.links{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}
+.slot{height:46px;background:#57396b;border-radius:0 0 14px 14px;box-shadow:inset 0 -10px 0 #3d264e;position:relative;z-index:1}
+.feed{overflow:clip;overflow-clip-margin:24px;margin:-10px 26px 0;filter:drop-shadow(10px 12px 0 #180d18)}
+.receipt{background:#e4dce4;color:var(--dark);padding:44px 24px 40px;font:15px/1.5 "IBM Plex Mono",ui-monospace,monospace;
+  --z:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/16px 100%;
+  -webkit-mask:var(--z);mask:var(--z);animation:print 1.4s steps(14) both}
+@keyframes print{from{transform:translateY(-70%)}}
+.receipt p{text-align:center}
+.receipt b{font-weight:600}
+.receipt ul{list-style:none;padding:14px 0;margin:16px 0;border-block:2px dashed}
+.receipt a{display:block;padding:8px 0;text-decoration:none}
+.receipt a:focus-visible{outline-color:var(--dark);outline-offset:0}
+.receipt a:hover b{text-decoration:underline}
+.row{display:flex;justify-content:space-between;gap:12px}
+.receipt .row+p{margin-top:18px}
+
+.app{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center;margin-top:clamp(48px,7vw,96px)}
+.app>div:first-child{display:grid;gap:18px;justify-items:start}
+.app ul,.more ul{padding-left:1.1em}
+.app li+li{margin-top:6px}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+.shots img{border-radius:10px;aspect-ratio:9/16;object-fit:cover;object-position:top;filter:brightness(.88)}
+.shots img:last-child{margin-top:44px}
+.app:nth-of-type(even) .shots{order:-1}
+
+.other{background:var(--yellow)}
+.other h2,dt{color:var(--gold)}
+.list{margin-top:40px;border-top:2px solid #5a4d31}
+.list article{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:12px clamp(24px,5vw,72px);padding:30px 0;border-bottom:2px solid #5a4d31}
+.list div{display:grid;gap:12px;align-content:start}
+.stack{background:var(--pink)}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px 48px;margin-top:40px}
+dt{font-weight:800;font-size:19px}
+dd{margin:4px 0 0}
+footer{background:#100d16}
+footer .in{display:grid;gap:22px;justify-items:start}
+@media(max-width:800px){
+  .hero .in,.app,.list article{grid-template-columns:minmax(0,1fr)}
+  .intro{padding-top:56px}
+  .slot{border-radius:14px}
+  .app:nth-of-type(even) .shots{order:0}
+}
+@media(max-width:420px){.feed{margin-inline:12px}.receipt{padding-inline:16px;font-size:14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.receipt{animation:none}}
+</style>
+</head>
+<body>
+<header class="band hero"><div class="in">
+  <div class="intro">
+    <h1>Zidan Aqila Muhammad</h1>
+    <p>I'm an Android developer. I build the apps people use at work: taking orders at the till, inspecting a site, or visiting the next customer. Mostly in Kotlin and Java.</p>
+    <div class="links">
+      <a class="btn" href="#live">See the apps</a>
+      <a href="#contact">Get in touch</a>
+      <a href="https://github.com/zidan161">GitHub profile</a>
+    </div>
+  </div>
+  <div>
+    <div class="slot"></div>
+    <div class="feed"><nav class="receipt" aria-label="Apps on Google Play">
+      <p><b>LIVE ON GOOGLE PLAY</b><br>and the year I joined each one</p>
+      <ul>
+        <li><a href="#pos"><span class="row"><b>Eresto POS Lite</b><span>2022</span></span>Restaurant point of sale</a></li>
+        <li><a href="#outlet"><span class="row"><b>JNC Outlet</b><span>2022</span></span>Shop point of sale</a></li>
+        <li><a href="#member"><span class="row"><b>JNC Member</b><span>2023</span></span>Member sales and stock</a></li>
+        <li><a href="#ims"><span class="row"><b>IMS HR</b><span>2023</span></span>Field inspection</a></li>
+        <li><a href="#ims"><span class="row"><b>Inspecto HR</b><span>2023</span></span>Same code, second brand</a></li>
+      </ul>
+      <div class="row"><b>TOTAL</b><b>5 apps</b></div>
+      <p>Thank you, come again</p>
+    </nav></div>
+  </div>
+</div></header>
+
+<main>
+<section class="band" id="live"><div class="in">
+  <h2>Live on Google Play</h2>
+
+  <article class="app" id="pos">
+    <div>
+      <h3>Eresto POS Lite</h3>
+      <p>Point of sale for restaurants: dine-in and take-away orders, split bills, payments, inventory, expenses and sales reports. It stores data on the device and syncs it with the server.</p>
+      <ul>
+        <li>Top contributor by commits in a multi-developer team</li>
+        <li>Integrated QRIS payments through Xendit</li>
+        <li>Built label and sticker printing, and improved receipt and kitchen printing</li>
+        <li>Added customer sync, member discounts, per-item voids and queue numbers</li>
+        <li>Moved view code from ButterKnife to ViewBinding and prepared the app for 16 KB page sizes</li>
+      </ul>
+      <p class="tech">Java, Kotlin, RxJava 3, Dagger 2, Retrofit, Room, WorkManager, Firebase</p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=eresto.pos.lite">Eresto POS Lite on Google Play</a>
+    </div>
+    <div class="shots">
+      <img src="img/pos-menu.webp" width="560" height="996" alt="Eresto POS Lite order screen with a grid of drinks and prices">
+      <img src="img/pos-payment.webp" width="560" height="996" alt="Eresto POS Lite payment screen with subtotal, discount and payment methods">
+    </div>
+  </article>
+
+  <article class="app" id="outlet">
+    <div>
+      <h3>JNC Outlet</h3>
+      <p>Tablet point of sale for J&amp;C Cookies outlets, covering sales, purchase orders, stock transfers, inventory reports, shifts and membership.</p>
+      <ul>
+        <li>Built the product return feature and added tax support</li>
+        <li>Updated pending orders and credit limit handling</li>
+        <li>Added logo printing on receipts</li>
+        <li>Replaced deprecated libraries for the 1.6.0 release</li>
+      </ul>
+      <p class="tech">Java, Kotlin, MVP, RxJava, Dagger 2, Retrofit, Room, Firebase, Bluetooth printing</p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.jnc.pos">JNC Outlet on Google Play</a>
+    </div>
+    <div class="shots">
+      <img loading="lazy" src="img/outlet-sale.webp" width="560" height="996" alt="JNC Outlet on a tablet, with products on the left and the order on the right">
+      <img loading="lazy" src="img/outlet-login.webp" width="560" height="996" alt="JNC Outlet login screen on a tablet above jars of cookies">
+    </div>
+  </article>
+
+  <article class="app" id="member">
+    <div>
+      <h3>JNC Member</h3>
+      <p>Phone app for J&amp;C Cookies members to sell products, order stock, manage deposits and points, and read their sales reports.</p>
+      <ul>
+        <li>Top contributor by commits</li>
+        <li>Built return requests and price adjustment by category</li>
+        <li>Added localization and customer filtering in sales history</li>
+        <li>Fixed crashes in payment printing and printer connection</li>
+      </ul>
+      <p class="tech">Java, MVP, RxJava, Dagger 2, Retrofit, Firebase, Bluetooth printing</p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.jnc.member">JNC Member on Google Play</a>
+    </div>
+    <div class="shots">
+      <img loading="lazy" src="img/member-categories.webp" width="560" height="996" alt="JNC Member product category grid">
+      <img loading="lazy" src="img/member-products.webp" width="560" height="996" alt="JNC Member product list with stock for each cookie">
+    </div>
+  </article>
+
+  <article class="app" id="ims">
+    <div>
+      <h3>IMS HR and Inspecto HR</h3>
+      <p>Inspection app for field staff and supervisors. Staff work through checklists with photo and video evidence, supervisors approve them, and attendance is checked by GPS.</p>
+      <ul>
+        <li>Top contributor by commits in a two-developer team</li>
+        <li>Built shift attendance with GPS radius checks, plus leave and overtime requests</li>
+        <li>Added AI review of checklist answers and photo evidence through the backend API</li>
+        <li>Replaced the old camera flow with CameraX and image compression</li>
+        <li>Set up two branded apps from one codebase</li>
+      </ul>
+      <p class="tech">Kotlin, MVVM, LiveData, Koin, Dagger 2, Retrofit, CameraX, Google Maps, Media3, Firebase, Material 3</p>
+      <div class="links">
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.eresto.ims.hr">IMS HR on Google Play</a>
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.eresto.inspecto.hr">Inspecto HR on Google Play</a>
+      </div>
+    </div>
+    <div class="shots">
+      <img loading="lazy" src="img/ims-checklist.webp" width="560" height="996" alt="Inspecto HR checklist question with progress, comments and photo or video evidence">
+      <img loading="lazy" src="img/ims-checkin.webp" width="560" height="996" alt="Inspecto HR check-in map showing the allowed radius around a site">
+    </div>
+  </article>
+</div></section>
+
+<section class="band other" id="more"><div class="in">
+  <h2>More projects</h2>
+  <div class="list">
+    <article>
+      <h3>BTN Sales (MaungHub)</h3>
+      <div>
+        <p>Lead map, visits and sales pipeline for bank field teams. I was the only committer on the Android app. I built the map with a custom grid overlay and nearby lead search, validated pipeline forms for five product categories, and rankings by user, branch and area.</p>
+        <p class="tech">Kotlin, Jetpack Compose, MVVM, Coroutines, Koin, Retrofit, DataStore, OpenStreetMap, Firebase. 2026</p>
+      </div>
+    </article>
+    <article>
+      <h3>Pleat</h3>
+      <div>
+        <p>A photo booth for a tablet, in progress. Guests pull a curtain, take four photos and get a strip on an 80 mm receipt printer over Bluetooth or the network. The shared code does its own dithering and ESC/POS output.</p>
+        <p class="tech">Kotlin Multiplatform, Compose Multiplatform, CameraX. 2026</p>
+      </div>
+    </article>
+    <article>
+      <h3>Food Analyzer</h3>
+      <div>
+        <p>Prototype that identifies food from a photo, estimates how many days it will stay fresh, and keeps a list of what is in the fridge.</p>
+        <p class="tech">Kotlin, Jetpack Compose, CameraX, Gemini API, Room, Flow. 2026</p>
+      </div>
+    </article>
+    <article>
+      <h3>Gigigo</h3>
+      <div>
+        <p>Two apps for a dental clinic. Patients browse services and doctors and send reservations to WhatsApp, and clinic staff answer them in a real-time chat with image sharing.</p>
+        <p class="tech">Kotlin, MVP, RxJava 3, Retrofit, Firebase Realtime Database and Storage. 2023</p>
+      </div>
+    </article>
+    <article>
+      <h3>Eksis C-Edu, Rara and Thawaf</h3>
+      <div>
+        <p>Three branded education apps in one project. Scan a QR code or barcode and the linked learning content opens inside the app.</p>
+        <p class="tech">Kotlin, ViewBinding, WebView, QR and barcode scanning. 2023 to 2024</p>
+      </div>
+    </article>
+    <article>
+      <h3>IMS, rebuilt three ways</h3>
+      <div>
+        <p>Early, unfinished versions of the inspection app, made to try other toolkits: Compose Multiplatform for Android and iOS, Flutter, and native Jetpack Compose.</p>
+        <p class="tech">Kotlin Multiplatform, Ktor, Ktorfit, Koin, Flutter, Dart, GetX. 2025 to 2026</p>
+      </div>
+    </article>
+  </div>
+</div></section>
+
+<section class="band stack" id="stack"><div class="in">
+  <h2>What I work with</h2>
+  <dl>
+    <div><dt>Languages</dt><dd>Kotlin, Java, Dart</dd></div>
+    <div><dt>UI</dt><dd>Jetpack Compose, Material 3, ViewBinding</dd></div>
+    <div><dt>Architecture</dt><dd>MVVM, MVP, Koin, Dagger 2</dd></div>
+    <div><dt>Async</dt><dd>Coroutines, Flow, RxJava, LiveData, WorkManager</dd></div>
+    <div><dt>Data and networking</dt><dd>Retrofit, Room, DataStore, Firebase</dd></div>
+    <div><dt>Camera, media and maps</dt><dd>CameraX, Media3, code scanning, Google Maps, OpenStreetMap</dd></div>
+    <div><dt>Payments and printing</dt><dd>Xendit QRIS, Bluetooth and network receipt printers, label printers</dd></div>
+    <div><dt>Cross-platform</dt><dd>Kotlin Multiplatform, Compose Multiplatform, Flutter</dd></div>
+    <div><dt>AI</dt><dd>Gemini API</dd></div>
+  </dl>
+</div></section>
+</main>
+
+<footer class="band" id="contact"><div class="in">
+  <h2>Get in touch</h2>
+  <p>Most of the apps above are private company code. My public repositories are on my profile.</p>
+  <div class="links">
+    <a class="btn" href="mailto:zidanam161@gmail.com">zidanam161@gmail.com</a>
+    <a href="https://www.linkedin.com/in/zidan-aqila-muhammad/">LinkedIn</a>
+    <a href="https://github.com/zidan161">GitHub</a>
+  </div>
+</div></footer>
+</body>
+</html>
